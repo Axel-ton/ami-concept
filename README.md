@@ -29,3 +29,7 @@ The documentation concept is published. A technical research prototype would req
 ## License
 
 This repository's existing `LICENSE.md` states CC BY 4.0 for conceptual descriptions and written material. Attribute the work, link the license, and indicate modifications.
+
+## Research structure
+
+The proposed research directory tree, hypothesis-record template, and illustrative what-if scenarios are documented in [Research Structure and What-If Scenarios](docs/RESEARCH_STRUCTURE_AND_WHAT_IFS.md). These are planning materials, not experimental results or implementation claims.
