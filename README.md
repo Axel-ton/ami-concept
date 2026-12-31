@@ -1,25 +1,31 @@
-# ami-concept
-Executive Summary — Adaptive Material Intelligence (AMI)
+# Adaptive Material Intelligence (AMI) — Executive Summary
 
-Adaptive Material Intelligence (AMI) is a conceptual framework exploring how future intelligent systems may emerge from material structure itself, rather than relying solely on centralized hardware or rigid architectures.
+> **Type:** Concept and research framing · **Implementation:** None claimed
 
-Inspired by natural systems—such as spider webs, honeycombs, neural tissue, and geological formations—AMI examines how resilience, efficiency, and adaptability arise through distributed, non-linear organization.
+## Overview
 
-In nature, intelligence and functionality often emerge without centralized control:
-	•	Spider webs route information (vibration) through multiple overlapping paths
-	•	Honeycombs form optimal geometry through local rules rather than global planning
-	•	Brains maintain function despite damage through redundancy and plasticity
-	•	Geological materials retain memory through stress, structure, and composition
+Adaptive Material Intelligence (AMI) is a conceptual framework exploring how material structure and distributed physical interactions might contribute to sensing, information flow, resilience, and computation.
 
-AMI proposes that similar principles could inform civilian, resilient infrastructure, particularly in environments where durability, efficiency, and adaptability are critical.
+The concept uses natural structures such as webs, cellular geometry, neural tissue, and geological formations as inspiration. These are analogies and research prompts, not demonstrations that a material currently performs general intelligence or computation.
 
-Key ideas include:
-	•	Distributed intelligence rather than single points of failure
-	•	Non-linear information flow that prioritizes resilience over raw speed
-	•	Structural computation, where form and material contribute to function
-	•	Self-reinforcing systems that adapt to stress rather than degrade
+## What this repository contains
 
-AMI is not a product, weapon, or deployment proposal.
-It is a conceptual lens intended to support interdisciplinary discussion across fields such as infrastructure resilience, material science, energy efficiency, and long-term systems design.
+This repository is the concise executive-summary edition of the AMI concept. It is intended to make the central question and boundaries easy to review. The longer research framing is maintained in [-AMI-Adaptive-Material-Intelligence](https://github.com/Axel-ton/-AMI-Adaptive-Material-Intelligence).
 
-This framework is shared openly to encourage responsible exploration and dialogue.
+## How to use
+
+1. Read the overview and disclaimer.
+2. Treat examples as conceptual analogies.
+3. Use the questions to guide literature review or a clearly scoped research proposal.
+4. Separate established scientific results from hypotheses and future possibilities.
+5. Cite and preserve attribution when reusing the material.
+
+There is no software to install or execute.
+
+## Development status and timeline
+
+The documentation concept is published. A technical research prototype would require a separately scoped hypothesis, measurable outputs, material/system selection, instrumentation, controls, and reproducible experiments. No completion date is claimed for that research.
+
+## License
+
+This repository's existing `LICENSE.md` states CC BY 4.0 for conceptual descriptions and written material. Attribute the work, link the license, and indicate modifications.
